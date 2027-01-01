@@ -1,6 +1,6 @@
 # Privacy policy: CursorCraft
 
-_Last updated: October 15, 2026 (v1.1.0)_
+_Last updated: January 1, 2027 (v1.1.0)_
 
 CursorCraft does not collect, store, sell or transmit any personal data.
 
